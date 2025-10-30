@@ -1,0 +1,58 @@
+# --- Python cache / compiled ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+*.env/
+*.venv/
+
+# --- Distribution / packaging ---
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# --- Local config / secrets ---
+*.env
+*.local
+*.sqlite3
+*.sqlite
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- IDE / editor ---
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.idea/
+*.iml
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- pytest / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+.cache/
+
+# --- my custom block ---
+*.crt
+compiled versions/
+geo-nearest-save/
+geoDB_creds.txt
